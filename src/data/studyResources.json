@@ -1,0 +1,78 @@
+{
+  "resources": [
+    {
+      "id": "initial-test-guide",
+      "fileName": "initial-test-guide.pdf",
+      "title": "Initial Test Preparation Guide",
+      "subject": "All subjects",
+      "pages": 6,
+      "description": "A concise guide to planning and practising for the initial selection test."
+    },
+    {
+      "id": "issb-preparation-guide",
+      "fileName": "issb-preparation-guide.pdf",
+      "title": "ISSB Preparation Guide",
+      "subject": "ISSB",
+      "pages": 5,
+      "description": "Review group tasks, interviews and the main ISSB preparation stages."
+    },
+    {
+      "id": "medical-checklist",
+      "fileName": "medical-checklist.pdf",
+      "title": "Medical Preparation Checklist",
+      "subject": "Medical",
+      "pages": 4,
+      "description": "Use a practical checklist to prepare for the medical assessment."
+    },
+    {
+      "id": "maths-formula-sheet",
+      "fileName": "maths-formula-sheet.pdf",
+      "title": "Mathematics Formula Sheet",
+      "subject": "Mathematics",
+      "pages": 5,
+      "description": "Review essential arithmetic, algebra and geometry formulas."
+    },
+    {
+      "id": "english-vocabulary-grammar",
+      "fileName": "english-vocabulary-grammar.pdf",
+      "title": "English Vocabulary and Grammar Guide",
+      "subject": "English",
+      "pages": 5,
+      "description": "Practise vocabulary, grammar rules and clear sentence construction."
+    },
+    {
+      "id": "pakistan-studies-gk-summary",
+      "fileName": "pakistan-studies-gk-summary.pdf",
+      "title": "Pakistan Studies and General Knowledge Summary",
+      "subject": "General Knowledge",
+      "pages": 7,
+      "description": "Refresh Pakistan studies, geography, civics and general knowledge."
+    }
+  ],
+  "instructors": [
+    {
+      "name": "Sana Farooq",
+      "qualification": "M.A. English Literature",
+      "subject": "English",
+      "experience": "9 years"
+    },
+    {
+      "name": "Kamran Ali",
+      "qualification": "M.Sc. Applied Mathematics",
+      "subject": "Mathematics",
+      "experience": "11 years"
+    },
+    {
+      "name": "Amina Saleem",
+      "qualification": "M.Sc. Psychology",
+      "subject": "Intelligence",
+      "experience": "8 years"
+    },
+    {
+      "name": "Fahad Qureshi",
+      "qualification": "M.A. Pakistan Studies",
+      "subject": "General Knowledge",
+      "experience": "7 years"
+    }
+  ]
+}

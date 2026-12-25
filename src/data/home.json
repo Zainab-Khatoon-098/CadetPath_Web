@@ -1,0 +1,54 @@
+{
+  "announcement": "Admissions open for the 2025–26 session",
+  "stats": [
+    { "value": "3", "label": "Forces to explore" },
+    { "value": "10", "label": "Preparation courses" },
+    { "value": "8", "label": "Student stories" }
+  ],
+  "branches": [
+    {
+      "name": "Pakistan Army",
+      "short": "ARMY",
+      "description": "Build discipline and confidence for an Army career.",
+      "tone": "army",
+      "symbol": "✦"
+    },
+    {
+      "name": "Pakistan Navy",
+      "short": "NAVY",
+      "description": "Prepare for naval selection and a life at sea.",
+      "tone": "navy",
+      "symbol": "⌁"
+    },
+    {
+      "name": "Pakistan Air Force",
+      "short": "AIR FORCE",
+      "description": "Strengthen your skills for a future in the Air Force.",
+      "tone": "air",
+      "symbol": "↗"
+    }
+  ],
+  "courses": [
+    {
+      "category": "ARMY",
+      "title": "PMA Long Course",
+      "detail": "Complete ISSB & initial test preparation",
+      "duration": "12 weeks",
+      "icon": "✦"
+    },
+    {
+      "category": "NAVY",
+      "title": "PN Cadet Entry",
+      "detail": "Academic, intelligence & interview prep",
+      "duration": "10 weeks",
+      "icon": "⌁"
+    },
+    {
+      "category": "AIR FORCE",
+      "title": "PAF Commissioned",
+      "detail": "Focused preparation for your next mission",
+      "duration": "10 weeks",
+      "icon": "↗"
+    }
+  ]
+}

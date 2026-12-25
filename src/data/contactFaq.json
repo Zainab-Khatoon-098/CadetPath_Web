@@ -1,0 +1,51 @@
+{
+  "contact": {
+    "address": "Karachi, Pakistan",
+    "phone": "+92 21 111 444 433",
+    "admissionsEmail": "admissions@cadetpath.pk",
+    "supportEmail": "support@cadetpath.pk",
+    "hours": "Monday to Saturday, 9:00 am–6:00 pm"
+  },
+  "faqs": [
+    {
+      "question": "Who is eligible to apply for a force entry?",
+      "answer": "Eligibility depends on the specific entry, education and current official criteria. Check the relevant Army, Navy or PAF official website before applying."
+    },
+    {
+      "question": "What are the age limits?",
+      "answer": "Age limits vary by force, entry type and recruitment notice. Check the current official recruitment notice for eligibility details."
+    },
+    {
+      "question": "What selection stages should I expect?",
+      "answer": "Selection may include an Initial Test, ISSB, Medical and Final Merit. The process and order can change, so confirm details with the official recruitment notice."
+    },
+    {
+      "question": "Are the course fees real?",
+      "answer": "Course fees are listed in PKR. Contact the academy for current fee details and payment options."
+    },
+    {
+      "question": "Can I request a refund?",
+      "answer": "For questions about a payment or refund, contact the academy directly using the details on this page."
+    },
+    {
+      "question": "How do I use the study materials?",
+      "answer": "Search by keyword or choose a subject, then view a PDF in a new tab or download it to your device."
+    },
+    {
+      "question": "How do I take a mock test and see my results?",
+      "answer": "Open Mock Tests, choose a test and answer its questions before the timer ends. Your results are saved in your browser and shown on the Results & Analytics and Dashboard pages."
+    },
+    {
+      "question": "How do I submit an application?",
+      "answer": "Use the Admission Form, complete each step and submit. Your application is saved in this browser and is not sent to any armed force."
+    },
+    {
+      "question": "How can I contact the academy?",
+      "answer": "Use the contact form to save a message in this browser, or contact the academy by phone or admissions or support email."
+    },
+    {
+      "question": "Is CadetPath affiliated with an armed force?",
+      "answer": "No. CadetPath is a student project and is not affiliated with any armed force."
+    }
+  ]
+}
